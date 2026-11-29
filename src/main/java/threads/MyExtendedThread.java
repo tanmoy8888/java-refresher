@@ -1,9 +1,9 @@
 package threads;
 
-public class MyThread extends Thread{
+public class MyExtendedThread extends Thread{
     public static void main(String[] args) {
         System.out.println("Name of current thread is :: "+Thread.currentThread().getName());
-        MyThread thread = new MyThread();
+        MyExtendedThread thread = new MyExtendedThread();
        thread.start();
         //thread.run();
     }
