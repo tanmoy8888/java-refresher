@@ -19,7 +19,7 @@ public class CustomThread extends Thread{
        c1.start();
         System.out.println("Custom "+c1.getState());
         Thread.sleep(200);
-        System.out.println("Main :: "+Thread.currentThread().getState());
+        System.out.println("Custom "+c1.getState());
         c1.join();
         System.out.println("Custom "+c1.getState());
 
