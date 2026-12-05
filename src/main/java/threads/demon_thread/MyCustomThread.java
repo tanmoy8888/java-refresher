@@ -12,6 +12,9 @@ public class MyCustomThread extends Thread{
 
     public static void main(String[] args) {
         MyCustomThread c1 = new MyCustomThread();
+        c1.setDaemon(true);
         c1.start();
+
+        System.out.println("Execution ends..........");
     }
 }
